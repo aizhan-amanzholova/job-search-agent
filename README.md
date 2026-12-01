@@ -1,6 +1,6 @@
 # Job Search Agent
 
-An automated job-search pipeline I built for my own move to the Netherlands, Denmark, Sweden or Ireland as a non-EU project manager who needs visa sponsorship.
+An automated job-search pipeline I built for my own move to the Netherlands, Denmark, Sweden or Ireland as a non-EU cizien who needs visa sponsorship.
 
 Every morning it reads the live job boards of **209 companies**, keeps only the roles that fit, screens out the ones that would be dead ends for me (local language required, 8+ years, no sponsorship), and builds an application pack for the best matches: a tailored one-page CV, a cover letter and the answers to the form. I review the shortlist and say which ones to send. Nothing is submitted without my yes.
 
@@ -80,6 +80,6 @@ Personal data (profile, generated CVs, reports, application state) is in `.gitig
 
 ## About me
 
-I'm a project manager in B2B SaaS. I coordinate a 9-team engineering department for a CTO and co-lead a company-wide AI adoption programme. This project is how I approach work: break a messy goal into a pipeline, automate what is repetitive, measure it, and keep people in charge of the decisions.
+I'm a project manager in B2B SaaS. This project is how I approach work: break a messy goal into a pipeline, automate what is repetitive, measure it, and keep people in charge of the decisions.
 
 [LinkedIn](https://www.linkedin.com/in/aizhan-amanzholova)
