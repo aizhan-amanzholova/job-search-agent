@@ -1,0 +1,64 @@
+{
+  "_help": "Answers used to fill application forms. Edit every value marked TODO. Leave a field as TODO and Claude will stop and ask instead of guessing. Never put passwords or ID numbers here.",
+  "first_name": "Alex",
+  "last_name": "Example",
+  "email": "alex@example.com",
+  "phone": "+00 000 000 000",
+  "linkedin": "https://www.linkedin.com/in/alex-example",
+  "portfolio_or_website": "TODO (optional, or leave empty)",
+  "current_city": "Your City",
+  "current_country": "Your Country",
+  "nationality": "TODO (e.g. your nationality)",
+  "work_authorization": {
+    "_help": "How to answer 'Are you legally authorised to work in <country>?' and 'Will you now or in the future require sponsorship?'",
+    "NL": {
+      "authorised_now": "No",
+      "needs_sponsorship": "Yes",
+      "note": "TODO e.g. 'I would need a Highly Skilled Migrant permit; the reduced salary threshold may apply for recent graduates.'"
+    },
+    "DK": {
+      "authorised_now": "No",
+      "needs_sponsorship": "Yes",
+      "note": "TODO"
+    },
+    "SE": {
+      "authorised_now": "No",
+      "needs_sponsorship": "Yes",
+      "note": "TODO"
+    },
+    "IE": {
+      "authorised_now": "No",
+      "needs_sponsorship": "Yes",
+      "note": "TODO e.g. 'I would need a Critical Skills or General Employment Permit.'"
+    }
+  },
+  "willing_to_relocate": "Yes",
+  "notice_period": "TODO (e.g. 1 month)",
+  "earliest_start_date": "TODO (e.g. 2027-01-15, or 'one month after offer')",
+  "salary_expectation": {
+    "_help": "Yearly gross. Used only when a form requires a number; otherwise Claude writes 'Open to discuss, in line with the market for the role'.",
+    "NL": "TODO (e.g. EUR 55,000)",
+    "DK": "TODO (e.g. DKK 560,000)",
+    "SE": "TODO (e.g. SEK 540,000)",
+    "IE": "TODO (e.g. EUR 60,000)"
+  },
+  "years_experience": {
+    "project_management": 3,
+    "total_professional": 5
+  },
+  "highest_degree": "TODO (e.g. MSc in Business Administration, 2019)",
+  "languages": "TODO (e.g. English (fluent), Spanish (native))",
+  "how_did_you_hear": "Company careers page",
+  "voluntary_questions": {
+    "_help": "Optional diversity / EEO questions. 'Prefer not to say' is used unless you change it.",
+    "gender": "Prefer not to say",
+    "ethnicity": "Prefer not to say",
+    "disability": "Prefer not to say",
+    "veteran": "Prefer not to say"
+  },
+  "consent_to_keep_cv_for_future_roles": "TODO (Yes / No)",
+  "submission_mode": {
+    "_help": "'confirm_batch' = Claude fills forms and submits only the jobs you approved in chat. 'fill_only' = Claude fills everything and stops before the submit button so you click it.",
+    "value": "confirm_batch"
+  }
+}

@@ -1,0 +1,15 @@
+# personal data and generated output
+daily/
+apply/profile.json
+apply/state.json
+apply/queue/
+apply/out/
+cv/cvs/
+cv/jobs.json
+scan/keys.json
+startups/ats_found.json
+*.xlsx
+*.docx
+*.pdf
+__pycache__/
+*.bak*
